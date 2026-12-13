@@ -175,6 +175,7 @@ fastfetch energy on the router.
 |  🧰  | **[SwiftDefaults](https://github.com/wiggly-sheets/swiftdefaults)**                  | Browse and toggle macOS defaults in plain English — every change revertible           |
 |  🖼️  | **[Wallpaper Selector](https://github.com/wiggly-sheets/wallpaper-selector)**        | Menu-bar wallpaper picker and rotator; local folders, themes, light/dark matching     |
 |  🎵  | **[MenuBarPlayer](https://github.com/wiggly-sheets/MenuBarPlayer)**                  | Menu-bar player for Spotify, Apple Music and MPD with a live spectrum visualizer      |
+| 🏷️  | **[MenuTitle](https://github.com/wiggly-sheets/menutitle)**                          | The focused window's title in your menu bar; reads yabai, no Dock icon                |
 |  ⌚  | **[google-health-pebble](https://github.com/wiggly-sheets/google-health-pebble)**    | Pebble watchapp showing a Google Health summary from any synced device                |
 |  📡  | **[WrtFetch](https://github.com/wiggly-sheets/WrtFetch)**                            | Fastfetch-inspired system info for OpenWrt, pure BusyBox `ash` — no Bash required     |
 |  🎸  | **[Is This Band…?](https://github.com/wiggly-sheets/is-this-band-raycast-extension)** | Raycast extension for emo/punk/metal/hardcore/indie verdicts                          |
@@ -205,7 +206,6 @@ fastfetch energy on the router.
 | :--: | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
 |  🐧  | **[dotfiles-linux](https://github.com/wiggly-sheets/dotfiles-linux)**    | The other side of the same habit                                        |
 |  🌐  | **[gluetun-webui](https://github.com/wiggly-sheets/gluetun-webui)**      | Web UI for a VPN-routed home network                                    |
-|  🏷️  | **[menutitle](https://github.com/wiggly-sheets/menutitle)**              | Focused window title in the menu bar                                    |
 |  🔤  | **[sketchybar-app-font](https://github.com/wiggly-sheets/sketchybar-app-font)** | Symbol font for SketchyBar, seeded from simple-bar             |
 
 </details>
