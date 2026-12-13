@@ -175,7 +175,6 @@ fastfetch energy on the router.
 |  🧰  | **[SwiftDefaults](https://github.com/wiggly-sheets/swiftdefaults)**                  | Browse and toggle macOS defaults in plain English — every change revertible           |
 |  🖼️  | **[Wallpaper Selector](https://github.com/wiggly-sheets/wallpaper-selector)**        | Menu-bar wallpaper picker and rotator; local folders, themes, light/dark matching     |
 |  🎵  | **[MenuBarPlayer](https://github.com/wiggly-sheets/MenuBarPlayer)**                  | Menu-bar player for Spotify, Apple Music and MPD with a live spectrum visualizer      |
-|  🔋  | **[Air-Battery](https://github.com/wiggly-sheets/Air-Battery)**                      | Battery levels for all your devices in the menu bar, the Dock and widgets             |
 |  ⌚  | **[google-health-pebble](https://github.com/wiggly-sheets/google-health-pebble)**    | Pebble watchapp showing a Google Health summary from any synced device                |
 |  📡  | **[WrtFetch](https://github.com/wiggly-sheets/WrtFetch)**                            | Fastfetch-inspired system info for OpenWrt, pure BusyBox `ash` — no Bash required     |
 |  🎸  | **[Is This Band…?](https://github.com/wiggly-sheets/is-this-band-raycast-extension)** | Raycast extension for emo/punk/metal/hardcore/indie verdicts                          |
@@ -187,6 +186,7 @@ fastfetch energy on the router.
 |      | Project                                                                    | What changed                                                        |
 | :--: | -------------------------------------------------------------------------- | ------------------------------------------------------------------- |
 |  🌦️  | **[WeatherDock](https://github.com/wiggly-sheets/WeatherDock)**           | Fork rebuilt for macOS 26: Open-Meteo + WAQI, Swift Charts, RainViewer radar |
+| 🔋    | **[Air-Battery](https://github.com/wiggly-sheets/Air-Battery)**           | Battery levels for all your devices in the menu bar, the Dock and widgets    |
 |  🖱️   | **[Mousecape-swiftUI](https://github.com/wiggly-sheets/Mousecape-swiftUI)** | SwiftUI cursor manager, Liquid Glass, separate light/dark cursors  |
 |  ⌨️   | **[spaces-renamer](https://github.com/wiggly-sheets/spaces-renamer)**      | Rewritten for Tahoe, plus automatic yabai space naming              |
 |  🧭  | **[Spacemap](https://github.com/wiggly-sheets/Spacemap)**                  | Interactive 2D map of yabai workspaces                              |
