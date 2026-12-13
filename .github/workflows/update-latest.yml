@@ -1,0 +1,84 @@
+name: Update latest releases
+
+on:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-latest
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repo
+        uses: actions/checkout@v4
+
+      - name: Fetch latest releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          repos=(
+            SketchyBar-Studio
+            swiftdefaults
+            wallpaper-selector
+            WeatherDock
+            Air-Battery
+            KBPulse
+            Mousecape-swiftUI
+            menutitle
+            Spacemap
+            spaces-renamer
+            Fluor
+            LeaderKey
+          )
+          : > /tmp/releases.jsonl
+          for repo in "${repos[@]}"; do
+            gh api "repos/wiggly-sheets/$repo/releases/latest" \
+              --jq "{repo: \"$repo\", tag: .tag_name, published_at: .published_at, url: .html_url}" \
+              >> /tmp/releases.jsonl || echo "No latest release for $repo; skipping"
+          done
+          jq -s 'sort_by(.published_at) | reverse' /tmp/releases.jsonl > /tmp/releases.json
+
+      - name: Update README latest releases block
+        run: |
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+
+          releases = json.loads(pathlib.Path("/tmp/releases.json").read_text())
+          lines = [
+              f"- **{r['repo']}** [{r['tag']}]({r['url']}) · {r['published_at'][:10]}"
+              for r in releases
+          ]
+          block = "<!-- LATEST:START -->\n" + "\n".join(lines) + "\n<!-- LATEST:END -->"
+          path = pathlib.Path("README.md")
+          text = path.read_text()
+          new_text, count = re.subn(
+              r"<!-- LATEST:START -->.*?<!-- LATEST:END -->",
+              block,
+              text,
+              flags=re.S,
+          )
+          if count != 1:
+              raise SystemExit(f"Expected exactly one latest releases block, found {count}")
+          path.write_text(new_text)
+          PY
+
+      - name: Commit latest releases if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No latest release changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update latest releases"
+          git push
