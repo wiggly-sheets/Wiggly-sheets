@@ -28,7 +28,7 @@
 <img src="https://img.shields.io/badge/Zig-1a1b26?style=for-the-badge&logo=zig&logoColor=f7a41d" alt="Zig">
 <img src="https://img.shields.io/badge/TypeScript-1a1b26?style=for-the-badge&logo=typescript&logoColor=7aa2f7" alt="TypeScript">
 <img src="https://img.shields.io/badge/Homebrew-1a1b26?style=for-the-badge&logo=homebrew&logoColor=e0af68" alt="Homebrew">
-<img src="https://img.shields.io/badge/yabai-1a1b26?style=for-the-badge&logo=windowsterminal&logoColor=7dcfff" alt="yabai">
+<img src="https://img.shields.io/badge/yabai-1a1b26?style=for-the-badge&logo=yabai&logoColor=7dcfff" alt="yabai">
 <img src="https://img.shields.io/badge/SketchyBar-1a1b26?style=for-the-badge&logo=macos&logoColor=bb9af7" alt="SketchyBar">
 <img src="https://img.shields.io/badge/Raycast-1a1b26?style=for-the-badge&logo=raycast&logoColor=f7768e" alt="Raycast">
 <img src="https://img.shields.io/badge/Neovim-1a1b26?style=for-the-badge&logo=neovim&logoColor=9ece6a" alt="Neovim">
