@@ -4,8 +4,9 @@
   Palette: Tokyo Night (bg #1a1b26 · blue #7aa2f7 · purple #bb9af7 · cyan #7dcfff)
 
   Sourced from public repos, READMEs, release tags and the Homebrew tap
-  (checked 2026-12-13). Release badges update themselves; project lists and
-  the dotfiles block are edited by hand — refresh them when a big app lands.
+  (checked 2026-12-13). Release badges and the latest-releases block update
+  themselves via Actions; project lists and the dotfiles block are edited by
+  hand — refresh them when a big app lands.
 
   TODO (optional, needs info only you have):
     1. Your name — the whoami block uses your handle.
@@ -37,6 +38,16 @@
 <br><br>
 
 <img src="https://komarev.com/ghpvc/?username=wiggly-sheets&style=for-the-badge&color=1a1b26&labelColor=24283b&label=VISITORS" alt="Profile visitor counter">
+
+<br><br>
+
+<a href="#whoami"><code>whoami</code></a> ·
+<a href="#now-shipping"><code>now-shipping</code></a> ·
+<a href="#currently-building"><code>currently-building</code></a> ·
+<a href="#projects"><code>projects</code></a> ·
+<a href="#stack"><code>stack</code></a> ·
+<a href="#stats"><code>stats</code></a> ·
+<a href="#dotfiles"><code>dotfiles</code></a>
 
 </div>
 
@@ -77,18 +88,53 @@ parts worth sharing as GitHub releases through my own Homebrew tap.
 <a href="https://github.com/wiggly-sheets/Air-Battery/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/Air-Battery?style=for-the-badge&color=1a1b26&labelColor=24283b&label=Air-Battery" alt="Latest Air-Battery release"></a>
 <a href="https://github.com/wiggly-sheets/KBPulse/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/KBPulse?style=for-the-badge&color=1a1b26&labelColor=24283b&label=KBPulse" alt="Latest KBPulse release"></a>
 <a href="https://github.com/wiggly-sheets/Mousecape-swiftUI/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/Mousecape-swiftUI?style=for-the-badge&color=1a1b26&labelColor=24283b&label=Mousecape" alt="Latest Mousecape-swiftUI release"></a>
+<a href="https://github.com/wiggly-sheets/menutitle/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/menutitle?style=for-the-badge&color=1a1b26&labelColor=24283b&label=MenuTitle" alt="Latest MenuTitle release"></a>
+<a href="https://github.com/wiggly-sheets/Spacemap/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/Spacemap?style=for-the-badge&color=1a1b26&labelColor=24283b&label=Spacemap" alt="Latest Spacemap release"></a>
+<a href="https://github.com/wiggly-sheets/spaces-renamer/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/spaces-renamer?style=for-the-badge&color=1a1b26&labelColor=24283b&label=spaces-renamer" alt="Latest spaces-renamer release"></a>
+<a href="https://github.com/wiggly-sheets/Fluor/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/Fluor?style=for-the-badge&color=1a1b26&labelColor=24283b&label=Fluor" alt="Latest Fluor release"></a>
+<a href="https://github.com/wiggly-sheets/LeaderKey/releases/latest"><img src="https://img.shields.io/github/v/release/wiggly-sheets/LeaderKey?style=for-the-badge&color=1a1b26&labelColor=24283b&label=LeaderKey" alt="Latest LeaderKey release"></a>
 
 </div>
 
 ```console
 $ brew tap wiggly-sheets/homebrew-tap
 $ brew trust wiggly-sheets/homebrew-tap
-$ brew install --cask sketchybar-studio swiftdefaults wallpaper-selector weatherdock air-battery kbpulse mousecape
+$ brew install --cask sketchybar-studio swiftdefaults wallpaper-selector weatherdock air-battery kbpulse mousecape menutitle spacemap spacesrenamer fluor leader-key
 ```
 
 > [!NOTE]
 > Every cask in the tap is generated from templates and follows the latest
 > stable upstream release, so `brew upgrade` just works.
+
+### Latest releases
+
+<sub>Auto-updated weekly by GitHub Actions. Dates are release publish dates.</sub>
+
+<!-- LATEST:START -->
+- **WeatherDock** [v3.1.0](https://github.com/wiggly-sheets/WeatherDock/releases/tag/v3.1.0) · 2026-12-13
+- **Mousecape-swiftUI** [v1.2.0](https://github.com/wiggly-sheets/Mousecape-swiftUI/releases/tag/v1.2.0) · 2026-12-13
+- **Air-Battery** [v1.6.9](https://github.com/wiggly-sheets/Air-Battery/releases/tag/v1.6.9) · 2026-12-08
+- **Spacemap** [v2.4.0](https://github.com/wiggly-sheets/Spacemap/releases/tag/v2.4.0) · 2026-12-05
+- **KBPulse** [v1.0.0](https://github.com/wiggly-sheets/KBPulse/releases/tag/v1.0.0) · 2026-12-01
+- **SketchyBar-Studio** [v1.1.0](https://github.com/wiggly-sheets/SketchyBar-Studio/releases/tag/v1.1.0) · 2026-11-23
+- **LeaderKey** [v1.18.2](https://github.com/wiggly-sheets/LeaderKey/releases/tag/v1.18.2) · 2026-11-23
+- **Fluor** [v2.8.1](https://github.com/wiggly-sheets/Fluor/releases/tag/v2.8.1) · 2026-11-23
+- **wallpaper-selector** [v1.1.1](https://github.com/wiggly-sheets/wallpaper-selector/releases/tag/v1.1.1) · 2026-11-23
+- **menutitle** [v1.1.7](https://github.com/wiggly-sheets/menutitle/releases/tag/v1.1.7) · 2026-11-23
+- **swiftdefaults** [v1.1.1](https://github.com/wiggly-sheets/swiftdefaults/releases/tag/v1.1.1) · 2026-11-23
+- **spaces-renamer** [v2.0.0](https://github.com/wiggly-sheets/spaces-renamer/releases/tag/v2.0.0) · 2026-11-22
+<!-- LATEST:END -->
+
+<details>
+<summary><strong>Install, updates &amp; contributing</strong></summary>
+
+- **Install once:** `brew tap wiggly-sheets/homebrew-tap`, then `brew trust wiggly-sheets/homebrew-tap` (required for third-party taps), then install any cask from the list above.
+- **Update:** `brew upgrade --cask <name>` — every cask tracks the latest stable upstream release.
+- **Bugs and ideas:** open an issue on the app repo and include your macOS version plus the steps that triggered it.
+- **Forks:** the forks above track upstream and add current-macOS fixes — check each repo README for what changed.
+- **Dotfiles:** clone [dotfiles-mac](https://github.com/wiggly-sheets/dotfiles-mac), read it before you stow it, then `stow <tool>` per folder.
+
+</details>
 
 ---
 
@@ -246,6 +292,13 @@ fastfetch energy on the router.
 <br><br>
 
 <img width="100%" src="https://streak-stats.demolab.com?user=wiggly-sheets&theme=tokyonight&hide_border=true&background=1a1b26&ring=bb9af7&fire=ff9e64&currStreakLabel=7aa2f7&sideLabels=c0caf5&dates=565f89" alt="Contribution streak card for wiggly-sheets" />
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiggly-sheets/Wiggly-sheets/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/wiggly-sheets/Wiggly-sheets/output/github-contribution-grid-snake.svg" alt="Animated snake eating through the wiggly-sheets contribution graph" />
+</picture>
 
 </div>
 
