@@ -111,8 +111,9 @@ $ brew install --cask sketchybar-studio swiftdefaults wallpaper-selector weather
 <sub>Auto-updated weekly by GitHub Actions. Dates are release publish dates.</sub>
 
 <!-- LATEST:START -->
-- **WeatherDock** [v3.1.0](https://github.com/wiggly-sheets/WeatherDock/releases/tag/v3.1.0) · 2026-12-13
-- **Mousecape-swiftUI** [v1.2.0](https://github.com/wiggly-sheets/Mousecape-swiftUI/releases/tag/v1.2.0) · 2026-12-13
+- **menutitle** [v1.1.9](https://github.com/wiggly-sheets/menutitle/releases/tag/v1.1.9) · 2026-12-15
+- **WeatherDock** [v3.2.2](https://github.com/wiggly-sheets/WeatherDock/releases/tag/v3.2.2) · 2026-12-14
+- **Mousecape-swiftUI** [v1.2.1](https://github.com/wiggly-sheets/Mousecape-swiftUI/releases/tag/v1.2.1) · 2026-12-13
 - **Air-Battery** [v1.6.9](https://github.com/wiggly-sheets/Air-Battery/releases/tag/v1.6.9) · 2026-12-08
 - **Spacemap** [v2.4.0](https://github.com/wiggly-sheets/Spacemap/releases/tag/v2.4.0) · 2026-12-05
 - **KBPulse** [v1.0.0](https://github.com/wiggly-sheets/KBPulse/releases/tag/v1.0.0) · 2026-12-01
@@ -120,7 +121,6 @@ $ brew install --cask sketchybar-studio swiftdefaults wallpaper-selector weather
 - **LeaderKey** [v1.18.2](https://github.com/wiggly-sheets/LeaderKey/releases/tag/v1.18.2) · 2026-11-23
 - **Fluor** [v2.8.1](https://github.com/wiggly-sheets/Fluor/releases/tag/v2.8.1) · 2026-11-23
 - **wallpaper-selector** [v1.1.1](https://github.com/wiggly-sheets/wallpaper-selector/releases/tag/v1.1.1) · 2026-11-23
-- **menutitle** [v1.1.7](https://github.com/wiggly-sheets/menutitle/releases/tag/v1.1.7) · 2026-11-23
 - **swiftdefaults** [v1.1.1](https://github.com/wiggly-sheets/swiftdefaults/releases/tag/v1.1.1) · 2026-11-23
 - **spaces-renamer** [v2.0.0](https://github.com/wiggly-sheets/spaces-renamer/releases/tag/v2.0.0) · 2026-11-22
 <!-- LATEST:END -->
