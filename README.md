@@ -286,8 +286,11 @@ fastfetch energy on the router.
 
 <br><br>
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=wiggly-sheets&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub statistics card for wiggly-sheets: pull requests, reviews and discussions" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=wiggly-sheets&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="Top languages card for wiggly-sheets" />
+<img width="100%" src="https://github-stats-extended.vercel.app/api?username=wiggly-sheets&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub statistics card for wiggly-sheets: pull requests, reviews and discussions" />
+
+<br><br>
+
+<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=wiggly-sheets&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="Top languages card for wiggly-sheets" />
 
 <br><br>
 
