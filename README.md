@@ -286,15 +286,15 @@ fastfetch energy on the router.
 
 <br><br>
 
+<img width="100%" src="https://streak-stats.demolab.com?user=wiggly-sheets&theme=tokyonight&hide_border=true&background=1a1b26&ring=bb9af7&fire=ff9e64&currStreakLabel=7aa2f7&sideLabels=c0caf5&dates=565f89" alt="Contribution streak card for wiggly-sheets" />
+
+<br><br>
+
 <img width="100%" src="https://github-stats-extended.vercel.app/api?username=wiggly-sheets&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub statistics card for wiggly-sheets: pull requests, reviews and discussions" />
 
 <br><br>
 
 <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=wiggly-sheets&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="Top languages card for wiggly-sheets" />
-
-<br><br>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=wiggly-sheets&theme=tokyonight&hide_border=true&background=1a1b26&ring=bb9af7&fire=ff9e64&currStreakLabel=7aa2f7&sideLabels=c0caf5&dates=565f89" alt="Contribution streak card for wiggly-sheets" />
 
 <br><br>
 
